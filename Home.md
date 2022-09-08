@@ -7,7 +7,7 @@ Shh0yaKit Wiki
 ## Release Note(Beta)
 ### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
 - 작성중
-### Version 1.0
+### [Version 1.0](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-10)
 - 작성중
 
 ## Guide
