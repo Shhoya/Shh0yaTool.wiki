@@ -1,1 +1,1 @@
-footer
+©2022 Shh0ya Security Lab. All rights reserved
