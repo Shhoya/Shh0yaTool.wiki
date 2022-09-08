@@ -5,6 +5,7 @@ Shh0yaKit Wiki
 - 사용에 대한 책임은 도구 사용자에게 있습니다.
 
 ## Release Note
+### Beta
 ### Version 1.1
 - 작성중
 
