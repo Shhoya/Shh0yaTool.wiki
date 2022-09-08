@@ -4,9 +4,10 @@ Shh0yaKit Wiki
 - Windows 10 1709 (Build 16299) ~ Windows 11 21H2 (Build 22000) 테스트 완료
 - 사용에 대한 책임은 도구 사용자에게 있습니다.
 
-## Release Note
-### Beta
+## Release Note(Beta)
 ### Version 1.1
+- 작성중
+### Version 1.0
 - 작성중
 
 ## Guide
