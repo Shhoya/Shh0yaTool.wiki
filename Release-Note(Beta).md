@@ -12,16 +12,19 @@
     - 시스템 스레드에 대한 간략한 요약 정보입니다.
     - 더블 클릭을 통해 해당 스레드의 콜 스택을 추적할 수 있습니다.(가능한 경우)
     - `Reason` 필드의 경우 비공개된 조건에 따라 변경됩니다.
-    
+
+    ![](https://github.com/Shhoya/Shh0yaTool/blob/main/Rsrc/1.1_00.png?raw=true)
 - Process Information
     - `User Thread View` 추가되었습니다.(비실시간)
     - 디버거로부터 보호되고 있는 스레드를 확인할 수 있습니다.
     - 심볼 확인이 가능합니다.
     
+    ![](https://github.com/Shhoya/Shh0yaTool/blob/main/Rsrc/1.1_01.png?raw=true)
 - ObjectCallbacks Viewer
     - 콜백 함수를 제거가 추가되었습니다.
     - 일반적으로 오브젝트 콜백의 경우 드라이버가 언로드 되는 시점에 함께 제거됩니다. 때문에 무분별한 제거는 BSOD를 유발할 수 있습니다.
     
+    ![](https://github.com/Shhoya/Shh0yaTool/blob/main/Rsrc/1.1_02.png?raw=true)
 - NotifyRoutines Viewer
     - `Process`, `Thread`, `Image` 에 대한 `NotifyRoutine` 제거가 추가되었습니다.
     
@@ -29,5 +32,6 @@
     - 기존에 다운로드 받는 기본 심볼 정보 외에 실시간으로 심볼을 다운로드 받도록 변경되었습니다.
     - 심볼이 존재하는 경우 다운로드를 시도하며, 다운로드가 완료되면 아래와 같이 심볼이 나타납니다.
 
+    ![](https://github.com/Shhoya/Shh0yaTool/blob/main/Rsrc/1.1_03.png?raw=true)
 ## Version 1.0
 - `Shh0yaEx` 도구를 공개용으로 변경하여 `Shh0yaKit` 이란 이름으로 새롭게 릴리즈 되었습니다.
