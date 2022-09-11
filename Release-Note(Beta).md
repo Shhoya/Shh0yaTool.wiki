@@ -2,12 +2,15 @@
 ### Bug Fix
 
 - 최초 실행 시 심볼 다운로드 지연으로 인한 `Notify Routine List` 또는 `Object Callback List` 를 불러오지 못하던 버그 수정
-- `Live Memory Viewer` 에서 텍스트가 선택된 상태에서 명령어를 입력할 경우, 폰트나 컬러가 변경되던 버그 수정
+- `Kernel Device Viewer`
+    - 현재 사용되지 않는 기능에 대한 제거(dump)
+- `Live Memory Viewer`
+    - 텍스트가 선택된 상태에서 명령어를 입력할 경우, 폰트나 컬러가 변경되던 버그 수정
 - 일부 폰트가 깨지는 현상을 수정하였습니다.
 - Windows 11 호환성이 안정화되었습니다.
 
 ### Update
-
+- 편의 기능 업데이트
 - Kernel Thread Viewer**(New)**
     - 시스템 스레드에 대한 간략한 요약 정보입니다.
     - 더블 클릭을 통해 해당 스레드의 콜 스택을 추적할 수 있습니다.(가능한 경우)
