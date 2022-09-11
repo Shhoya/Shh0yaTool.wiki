@@ -10,5 +10,4 @@ Shh0yaKit Wiki
 ### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
 ### [Version 1.0](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-10)
 
-## [Guide](https://github.com/Shhoya/Shh0yaTool/wiki/Shh0yaKit-Guide)
-- 작성중
+## [Features](https://github.com/Shhoya/Shh0yaTool/wiki/Shh0yaKit-Guide)
