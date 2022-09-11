@@ -6,6 +6,7 @@ Shh0yaKit Wiki
 - **사용에 대한 책임은 도구 사용자에게 있습니다.**
 
 ## [Features](https://github.com/Shhoya/Shh0yaTool/wiki/Features)
+### [Process Information](https://github.com/Shhoya/Shh0yaTool/wiki/Features#process-informationshortcut--f2)
 
 ## [Release Note(Beta)](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta))
 ### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
