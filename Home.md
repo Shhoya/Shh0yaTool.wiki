@@ -5,9 +5,9 @@ Shh0yaKit Wiki
 - 취약한 드라이버를 이용하여 서명되지 않은 드라이버를 로드합니다.
 - **사용에 대한 책임은 도구 사용자에게 있습니다.**
 
+## [Features](https://github.com/Shhoya/Shh0yaTool/wiki/Shh0yaKit-Guide)
 
 ## [Release Note(Beta)](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta))
 ### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
 ### [Version 1.0](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-10)
 
-## [Features](https://github.com/Shhoya/Shh0yaTool/wiki/Shh0yaKit-Guide)
