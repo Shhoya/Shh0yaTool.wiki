@@ -1,3 +1,19 @@
+## Version 1.2
+### Bug Fix
+- Heap Corruption fix and bug fix
+
+### Update
+- `Symbol Parser`
+    - 심볼 파싱 기능이 추가되었습니다. 리버서들에게는 클래스 또는 구조체의 각 멤버 오프셋이 매우 중요한 역할을 하기 때문입니다.
+- `Live Memory Viewer`
+    - `dt`, `setsym` 명령어가 추가되었습니다.
+    - `setsym <symbol path> <file path>`
+    - `dt <typename> <address>`
+- `SSDT Viewer`
+    - nt, win32k 의 ssdt viewer 가 추가되었습니다.
+- `VMX Feature`
+    - VMM 활성화 등 현재 기능은 추가되었으나 안정성 확보를 위해 비활성화 되어 있습니다.
+
 ## Version 1.1
 ### Bug Fix
 
