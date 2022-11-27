@@ -9,6 +9,7 @@ Shh0yaKit Wiki
 ### [Process Information](https://github.com/Shhoya/Shh0yaTool/wiki/Features#process-informationshortcut--f2)
 
 ## [Release Note(Beta)](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta))
+### [Version 1.2](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-12)
 ### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
 ### [Version 1.0](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-10)
 
