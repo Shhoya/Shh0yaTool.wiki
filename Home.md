@@ -16,7 +16,7 @@ Shh0yaKit Wiki
 #### [Kernel Table List](https://github.com/Shhoya/Shh0yaTool/wiki/Features#kernel-table-list)
 
 ## [Release Note(Beta)](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta))
-### [Version 1.2](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-12)
-### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
-### [Version 1.0](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-10)
+#### [Version 1.2](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-12)
+#### [Version 1.1](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-11)
+#### [Version 1.0](https://github.com/Shhoya/Shh0yaTool/wiki/Release-Note(Beta)#version-10)
 
